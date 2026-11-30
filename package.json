@@ -1,0 +1,17 @@
+{
+  "name": "gabrielbiscaia",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "render": "bun scripts/render.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "satori": "^0.64.1"
+  }
+}
