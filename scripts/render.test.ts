@@ -4,16 +4,9 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
 import { hero, stackGroups } from './content'
+import { FORBIDDEN } from './forbidden'
 import { renderAll } from './render'
 
-export const FORBIDDEN = [
-  'mobile',
-  'React Native',
-  'Tailwind',
-  'Vercel AI SDK',
-  'Prototypes to production',
-  '—',
-]
 
 const FILES = ['hero-dark.svg', 'hero-light.svg', 'stack-dark.svg', 'stack-light.svg']
 const DOTS = ['#5856D6', '#007AFF', '#34C759', '#30B0C7', '#AF52DE', '#FF9500']

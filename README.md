@@ -1,17 +1,21 @@
-### Hi, I'm Gabriel 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Gabriel Biscaia, Software Engineer. Web products, AI and agentic systems.">
+</picture>
 
-Software Engineer focused on building web and mobile products, using AI-native and agentic development workflows.
+## Hi, I'm Gabriel.
 
----
-### Connect
+Software Engineer focused on web products, AI and agentic systems, built with AI-native development workflows. I graduated in Computer Science at Universidade Estadual de Maringá.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabrielbiscaia)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://gabrielbiscaia.com.br)
+## Stack
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python, SQL. Frameworks: React, Next.js, Node.js, FastAPI. Databases: PostgreSQL, Supabase, MySQL, MongoDB. Cloud and DevOps: Docker, Vercel, Railway. AI: LLM APIs, AI SDKs, MCP servers. Tools: Git, GitHub, Claude Code, n8n.">
+</picture>
 
-### GitHub Stats
+## Get in touch
 
-<a href="https://github.com/gabrielbiscaia">
-  <img height="185em" src="https://github-stats-extended.vercel.app/api?username=gabrielbiscaia&show_icons=true&theme=swift&hide_border=true&count_private=true" />
-  <img height="185em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gabrielbiscaia&layout=compact&theme=swift&hide_border=true&hide=html,css" />
-</a>
+<img src="assets/icons/globe.svg" width="16" height="16" alt=""> [gabrielbiscaia.com.br](https://gabrielbiscaia.com.br)<br>
+<img src="assets/icons/linkedin.svg" width="16" height="16" alt=""> [in/gabrielbiscaia](https://linkedin.com/in/gabrielbiscaia)<br>
+<img src="assets/icons/download.svg" width="16" height="16" alt=""> [Resume (PDF)](https://gabrielbiscaia.com.br/Gabriel_Biscaia_Resume.pdf)
