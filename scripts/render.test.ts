@@ -44,6 +44,11 @@ describe('renderAll', () => {
     expect(dark).not.toContain('fill="#000"')
   })
 
+  test.each(FILES)('committed assets/%s matches the current source (run bun run render)', (f) => {
+    const committed = readFileSync(join(import.meta.dir, '..', 'assets', f), 'utf8')
+    expect(read(f) === committed).toBe(true)
+  })
+
   test('stack shows all six accent dots', () => {
     const svg = read('stack-light.svg')
     for (const c of DOTS) expect(svg.toLowerCase()).toContain(c.toLowerCase())
